@@ -1,0 +1,46 @@
+name: New import source
+description: A recipe site, protocol repository or workout format Rhylthyme should import from
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Importers live in [rhylthyme-importers](https://github.com/rhylthyme/rhylthyme-importers). Each one turns an external source into program JSON; see the existing importers there for the pattern.
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Name and URL of the site, API or file format
+      placeholder: Cooklang (https://cooklang.org)
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: How is the data available?
+      options:
+        - Public API, no key
+        - API that needs a key or account
+        - File format (people have the files)
+        - Web pages only
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example item
+      description: A link to one recipe, protocol or workout, and which parts carry timing (durations, waits, equipment).
+    validations:
+      required: true
+  - type: textarea
+    id: licence
+    attributes:
+      label: Terms of use
+      description: Anything you know about whether the content may be imported and shown.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to write this importer myself

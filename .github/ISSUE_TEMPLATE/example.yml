@@ -1,0 +1,39 @@
+name: Example program
+description: Propose a recipe, protocol, run-of-show or workout for the examples collection
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Examples live in [rhylthyme-examples](https://github.com/rhylthyme/rhylthyme-examples). The best ones show something a plain list can't: parallel tracks, shared equipment, or a fixed finish time.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Cooking
+        - Lab protocol
+        - Event or run-of-show
+        - Workout
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it schedules
+      description: The tracks, the shared equipment, and what makes the timing interesting.
+      placeholder: Three dishes, one oven, everything on the table at 7 pm.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where the steps and times come from (a link, a published protocol, your own practice).
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I'd like to write this program myself
