@@ -1,0 +1,40 @@
+name: Bug report
+description: Something doesn't work the way the docs say it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. For a security problem, please don't use this form; see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: |
+        The exact commands, and the program JSON if one is involved (trim it to the smallest program that still shows the problem).
+      placeholder: |
+        rhylthyme validate party.json --strict
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or error message
+      description: Paste it in full; it is formatted as code automatically.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`rhylthyme --version`, the package version, or the app and its version"
+      placeholder: rhylthyme 0.5.0, Python 3.12, macOS 15
+    validations:
+      required: true

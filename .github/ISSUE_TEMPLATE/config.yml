@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or "is Rhylthyme right for this?"
+    url: https://github.com/rhylthyme/rhylthyme/discussions
+    about: Ask in Discussions, where answers stay findable for the next person.
+  - name: Documentation
+    url: https://docs.rhylthyme.com
+    about: Guides, the command reference and the program format.
+  - name: Security problem
+    url: https://github.com/rhylthyme/.github/blob/main/SECURITY.md
+    about: Please report privately, not in a public issue.
